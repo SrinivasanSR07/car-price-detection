@@ -9,7 +9,7 @@ A full-stack machine learning project that predicts used car resale prices using
 ```
 car_price_project/
 ├── model/
-│   └── train.py              # ML training script
+│   └── train.ipynb              # ML training script
 ├── backend/
 │   ├── app.py                # Flask REST API
 │   ├── requirements.txt      # Python dependencies
@@ -57,7 +57,7 @@ pip install -r backend/requirements.txt
 
 ### 2. Train the Model
 ```bash
-python model/train.py
+python model/train.ipynb
 ```
 This generates `model.pkl`, `encoders.pkl`, `feature_names.pkl`, `model_meta.json` in `backend/`.
 
